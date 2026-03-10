@@ -1,0 +1,306 @@
+.projectsSection {
+  padding: 8rem 0;
+  background-color: var(--bg-main);
+  position: relative;
+  overflow: hidden;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.sectionTitle span {
+  color: var(--primary);
+}
+
+.underline {
+  width: 60px;
+  height: 4px;
+  background: var(--primary);
+  margin: 0 auto 1.5rem;
+  border-radius: 2px;
+}
+
+.description {
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+/* Open Source Section */
+.osContainer {
+  margin-bottom: 8rem;
+  border-radius: 2rem;
+  overflow: hidden;
+  padding: 4rem;
+  background: var(--bg-card);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.05);
+}
+
+.osContent {
+  width: 100%;
+}
+
+.tagLine {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 480px) {
+  .osTitle {
+    font-size: 1.75rem;
+  }
+  .osActions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .osBtnPrimary, .osBtnSecondary {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .osContainer {
+    padding: 2rem 1.5rem;
+    margin-bottom: 5rem;
+  }
+  .osTitle {
+    font-size: 2.25rem;
+  }
+  .osDesc {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+  }
+  .osStats {
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+}
+
+.osTitle {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-heading);
+}
+
+.osDesc {
+  font-size: 1.25rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  max-width: 700px;
+  margin-bottom: 2.5rem;
+}
+
+.osStats {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.osActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.osBtnPrimary {
+  padding: 1rem 2.5rem;
+  border-radius: 3rem;
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 10px 20px var(--primary-glow);
+}
+
+.osBtnSecondary {
+  padding: 1rem 2rem;
+  border-radius: 3rem;
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  font-weight: 700;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.osBtnSecondary:hover {
+  background: var(--border-color);
+}
+
+/* Project Cards */
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 3rem;
+}
+
+@media (max-width: 768px) {
+  .projectsGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.projectCard {
+  border-radius: 1.5rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.imageWrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.projectCard:hover .overlay {
+  opacity: 1;
+}
+
+.projectCard:hover .imageWrapper img {
+  transform: scale(1.1);
+}
+
+.overlayLinks {
+  display: flex;
+  gap: 1rem;
+}
+
+.iconLink {
+  width: 45px;
+  height: 45px;
+  background: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.projectInfo {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.techStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.badge {
+  background: var(--primary-glow);
+  color: var(--primary);
+  padding: 0.25rem 0.75rem;
+  border-radius: 2rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.projectTitle {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+  color: var(--text-main);
+}
+
+.projectDesc {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  flex: 1;
+}
+
+.cardActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.viewDetails {
+  padding: 0.6rem 1.25rem;
+  border-radius: 0.75rem;
+  background: var(--border-color);
+  color: var(--text-main);
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.repoLinks {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.actionBtn {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--primary);
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.5rem;
+  background: var(--primary-glow);
+  transition: all 0.2s ease;
+}
+
+.actionBtn:hover {
+  background: var(--primary);
+  color: white;
+}
